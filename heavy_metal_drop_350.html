@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>СЛАДКИЕ ДЫРОЧКИ ⚡ MEGA⚡HYPE — 350 € | HEAVY METAL EDITION</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Oswald:wght@600;700&family=Russo+One&display=swap" rel="stylesheet" />
+
+  <style>
+    /* СТРОГО БЕЗ СКРУГЛЕНИЙ УГЛОВ (0PX RADIUS EVERYWHERE) */
+    *, *::before, *::after {
+      border-radius: 0 !important;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-pitch: #050505;
+      --bg-steel: #0f0f0f;
+      --crimson: #ff001e;
+      --dark-blood: #b80016;
+      --chrome-grad: linear-gradient(180deg, #ffffff 0%, #b8b8b8 46%, #555555 52%, #e5e5e5 100%);
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+      background: #050505;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #ff001e;
+      border: 1px solid #ffffff;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-pitch);
+      color: #f4f4f5;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    body {
+      background-color: #050505;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(255, 0, 30, 0.24) 0%, transparent 55%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 28px 28px, 28px 28px;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 68px;
+    }
+
+    @media (min-width: 1024px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    /* Оптимизация тапов на iOS Safari и WebView */
+    button, a, input {
+      touch-action: manipulation;
+    }
+
+    /* Гарантия чистых оригинальных фотографий без фильтров, наложений и искажений */
+    img {
+      filter: none !important;
+      mix-blend-mode: normal !important;
+      opacity: 1 !important;
+      isolation: isolate;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Металлический хром-текст */
+    .chrome-text {
+      background: var(--chrome-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(2px 2px 0px #000000);
+    }
+
+    /* Агрессивный красно-хромовый металл-текст */
+    .metal-red-text {
+      font-family: 'Russo One', 'Oswald', sans-serif;
+      background: linear-gradient(
+        180deg,
+        #ff99ac 0%,
+        #ff001e 35%,
+        #7a0010 52%,
+        #ff001e 75%,
+        #ff4d6d 100%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      -webkit-text-stroke: 1px #e5e5e5;
+      filter: drop-shadow(2px 2px 0px #000000) drop-shadow(0 0 12px rgba(255, 0, 30, 0.65));
+      letter-spacing: 0.03em;
+    }
+
+    .brand-hero-title {
+      font-size: clamp(1.3rem, 5.4vw, 3.1rem);
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    /* Брутальные металлические блоки с двойными жёсткими рамками */
+    .brutal-box {
+      background-color: var(--bg-steel);
+      border: 2px solid var(--crimson);
+      outline: 1px solid #ffffff;
+      outline-offset: -5px;
+      box-shadow: 5px 5px 0px var(--dark-blood);
+    }
+
+    .brutal-box-chrome {
+      background-color: var(--bg-steel);
+      border: 2px solid #b8b8b8;
+      box-shadow: 4px 4px 0px var(--crimson);
+    }
+
+    /* Кнопка с металлическим бликом-разрезом */
+    .brutal-btn {
+      position: relative;
+      overflow: hidden;
+      font-family: 'Russo One', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border: 2px solid #ffffff;
+      background: linear-gradient(180deg, #ff001e 0%, #990012 100%);
+      color: #ffffff;
+      box-shadow: 4px 4px 0px #b80016;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+      cursor: pointer;
+    }
+
+    .brutal-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      transform: skewX(-28deg);
+      transition: left 0.45s ease;
+      pointer-events: none;
+    }
+
+    .brutal-btn:hover::after {
+      left: 150%;
+    }
+
+    .brutal-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px #ffffff, 0 0 22px rgba(255, 0, 30, 0.8);
+    }
+
+    .brutal-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #ffffff;
+    }
+
+    .brutal-btn-secondary {
+      font-family: 'Russo One', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border: 2px solid var(--crimson);
+      background: #050505;
+      color: #f4f4f5;
+      box-shadow: 4px 4px 0px var(--dark-blood);
+      transition: all 0.12s ease;
+      cursor: pointer;
+    }
+
+    .brutal-btn-secondary:hover {
+      background: var(--crimson);
+      color: #ffffff;
+      border-color: #ffffff;
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px var(--dark-blood);
+    }
+
+    /* ДЕКОРАТИВНЫЕ БОКОВЫЕ КРАСНЫЕ МОЛНИИ — СТРОГО pointer-events: none */
+    .side-lightning-rail {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 20px;
+      pointer-events: none !important;
+      user-select: none !important;
+      z-index: 15;
+      overflow: hidden;
+    }
+
+    @media (min-width: 640px) {
+      .side-lightning-rail {
+        width: 50px;
+      }
+    }
+
+    .side-lightning-rail * {
+      pointer-events: none !important;
+    }
+
+    .side-lightning-left {
+      left: 0;
+      border-right: 1px solid rgba(255, 0, 30, 0.65);
+      background: linear-gradient(90deg, rgba(255, 0, 30, 0.28) 0%, rgba(5, 5, 5, 0.9) 100%);
+    }
+
+    .side-lightning-right {
+      right: 0;
+      border-left: 1px solid rgba(255, 0, 30, 0.65);
+      background: linear-gradient(270deg, rgba(255, 0, 30, 0.28) 0%, rgba(5, 5, 5, 0.9) 100%);
+    }
+
+    .lightning-svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 0 6px #ff001e) drop-shadow(0 0 14px #b80016);
+      animation: electricPulse 2s infinite alternate ease-in-out;
+    }
+
+    @keyframes electricPulse {
+      0% {
+        opacity: 0.85;
+        filter: drop-shadow(0 0 4px #ff001e) drop-shadow(0 0 10px #b80016);
+      }
+      50% {
+        opacity: 1;
+        filter: drop-shadow(0 0 12px #ff4d6d) drop-shadow(0 0 24px #ff001e);
+      }
+      56% {
+        opacity: 0.58;
+      }
+      65% {
+        opacity: 1;
+        filter: drop-shadow(0 0 15px #ff859b) drop-shadow(0 0 28px #ff001e);
+      }
+      100% {
+        opacity: 0.95;
+        filter: drop-shadow(0 0 7px #ff001e) drop-shadow(0 0 16px #b80016);
+      }
+    }
+
+    /* Бегущая строка */
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 24s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Миниатюры и селектор размеров */
+    .thumb-card {
+      border: 2px solid #404040;
+      transition: all 0.15s ease;
+    }
+    .thumb-card:hover {
+      border-color: #ff001e;
+    }
+    .thumb-card.active {
+      border: 2px solid #ff001e;
+      box-shadow: 3px 3px 0px #b80016, 0 0 12px rgba(255, 0, 30, 0.55);
+    }
+
+    .size-btn {
+      border: 2px solid #555555;
+      background: #050505;
+      color: #d4d4d4;
+      font-family: 'Russo One', sans-serif;
+      transition: all 0.12s ease;
+    }
+    .size-btn:hover {
+      border-color: #ff001e;
+      color: #ffffff;
+    }
+    .size-btn.selected {
+      border: 2px solid #ffffff;
+      background: #ff001e;
+      color: #ffffff;
+      box-shadow: 3px 3px 0px #b80016;
+    }
+
+    /* МОДАЛЬНАЯ / ВЫДВИЖНАЯ КОРЗИНА (#cart-modal) — z-index: 9999 */
+    #cart-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background-color: rgba(0, 0, 0, 0.88);
+      justify-content: flex-end;
+      align-items: stretch;
+    }
+
+    #cart-modal.is-open {
+      display: flex !important;
+    }
+
+    /* Общие модальные окна (размеры, лайтбокс) */
+    .metal-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9998;
+      background-color: rgba(0, 0, 0, 0.92);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .metal-modal.is-open {
+      display: flex !important;
+    }
+  </style>
+  <script>
+    // Глобальная инициализация состояния и обработчиков до рендера DOM для исключения ReferenceError
+    window.UNIT_PRICE_EUR = 350;
+    window.TG_BOT_USERNAME = 'sladkie_drop_bot';
+
+    window.galleryPhotos = [
+      {
+        src: 'https://i.postimg.cc/4NCS9Kwy/IMG-5828.jpg',
+        caption: 'КАДР 01 / 04 — ФУТБОЛКА MEGA⚡HYPE УССУРИЙСК'
+      },
+      {
+        src: 'https://i.postimg.cc/htyp4hYW/IMG-5825.jpg',
+        caption: 'КАДР 02 / 04 — ЛУКБУК #01 (ПОСАДКА В ЗАЛЕ)'
+      },
+      {
+        src: 'https://i.postimg.cc/MpPdZXLx/IMG-5826.jpg',
+        caption: 'КАДР 03 / 04 — ЛУКБУК #02 (УЛИЦЫ УССУРИЙСКА)'
+      },
+      {
+        src: 'https://i.postimg.cc/t4S2R7cH/IMG-5827.jpg',
+        caption: 'КАДР 04 / 04 — ЛУКБУК #03 (ЗЕРКАЛО БУТИКА)'
+      }
+    ];
+
+    window.sizeStockMap = {
+      S: 3,
+      M: 5,
+      L: 4,
+      XL: 2,
+      XXL: 1
+    };
+
+    window.currentPhotoIndex = 0;
+    window.lightboxPhotoIndex = 0;
+    window.selectedSize = 'L';
+    window.productQty = 1;
+    window.cartItems = [];
+    window.lastGeneratedOrderCode = 'SD-0000';
+
+    window.selectPhoto = function(index) {
+      const total = window.galleryPhotos.length;
+      window.currentPhotoIndex = ((index % total) + total) % total;
+
+      const mainImg = document.getElementById('mainProductImage');
+      const mainCaption = document.getElementById('mainPhotoCaption');
+      const currentItem = window.galleryPhotos[window.currentPhotoIndex];
+
+      if (mainImg && currentItem) {
+        mainImg.src = currentItem.src;
+        mainImg.alt = currentItem.caption;
+      }
+      if (mainCaption && currentItem) {
+        mainCaption.textContent = currentItem.caption;
+      }
+
+      const thumbs = document.querySelectorAll('#thumbnailGrid .thumb-card');
+      thumbs.forEach((btn, idx) => {
+        if (idx === window.currentPhotoIndex) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+    };
+
+    window.stepGallery = function(delta) {
+      window.selectPhoto(window.currentPhotoIndex + delta);
+    };
+
+    window.openLightbox = function(index) {
+      const total = window.galleryPhotos.length;
+      window.lightboxPhotoIndex = ((index % total) + total) % total;
+      const modal = document.getElementById('lightboxModal');
+      const img = document.getElementById('lightboxImg');
+      const caption = document.getElementById('lightboxCaption');
+      const item = window.galleryPhotos[window.lightboxPhotoIndex];
+
+      if (img && item) {
+        img.src = item.src;
+      }
+      if (caption && item) {
+        caption.textContent = item.caption;
+      }
+      if (modal) {
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+    };
+
+    window.stepLightbox = function(delta) {
+      window.openLightbox(window.lightboxPhotoIndex + delta);
+    };
+
+    window.closeLightbox = function() {
+      const modal = document.getElementById('lightboxModal');
+      if (modal) {
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+    };
+
+    window.openSizeModal = function() {
+      const modal = document.getElementById('sizeModal');
+      if (modal) {
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+    };
+
+    window.closeSizeModal = function() {
+      const modal = document.getElementById('sizeModal');
+      if (modal) {
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+    };
+
+    window.handleBackdropClick = function(event, modalId, closeFn) {
+      if (event.target && event.target.id === modalId && typeof closeFn === 'function') {
+        closeFn();
+      }
+    };
+
+    window.selectSize = function(size) {
+      window.selectedSize = size;
+      const label = document.getElementById('selectedSizeLabel');
+      const stockNote = document.getElementById('sizeStockNote');
+      if (label) label.textContent = size;
+      if (stockNote) {
+        const count = window.sizeStockMap[size] || 2;
+        stockNote.textContent = `(В НАЛИЧИИ: ${count} ШТ.)`;
+      }
+
+      document.querySelectorAll('#sizeSelector .size-btn').forEach((btn) => {
+        if (btn.getAttribute('data-size') === size) {
+          btn.classList.add('selected');
+        } else {
+          btn.classList.remove('selected');
+        }
+      });
+    };
+
+    window.changeProductQty = function(delta) {
+      window.productQty = Math.max(1, Math.min(20, window.productQty + delta));
+      const qtyEl = document.getElementById('productQtyDisplay');
+      const subtotalEl = document.getElementById('subtotalPreview');
+      const addBtnPriceEl = document.getElementById('addBtnPrice');
+      const total = window.productQty * window.UNIT_PRICE_EUR;
+
+      if (qtyEl) qtyEl.textContent = String(window.productQty);
+      if (subtotalEl) subtotalEl.textContent = `${total} €`;
+      if (addBtnPriceEl) addBtnPriceEl.textContent = `${total} €`;
+    };
+
+    window.openCart = function() {
+      window.renderCart();
+      const modal = document.getElementById('cart-modal');
+      if (modal) {
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+    };
+
+    window.closeCart = function() {
+      const modal = document.getElementById('cart-modal');
+      if (modal) {
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+    };
+
+    window.addToCartAndOpen = function() {
+      const existing = window.cartItems.find((item) => item.size === window.selectedSize);
+      if (existing) {
+        existing.qty += window.productQty;
+      } else {
+        window.cartItems.push({
+          title: 'ФУТБОЛКА СЛАДКИЕ ДЫРОЧКИ — MEGA⚡HYPE',
+          size: window.selectedSize,
+          qty: window.productQty,
+          price: window.UNIT_PRICE_EUR,
+          image: window.galleryPhotos[0].src
+        });
+      }
+      window.updateCartCounters();
+      window.openCart();
+    };
+
+    window.quickAddFromEmptyCart = function() {
+      window.cartItems.push({
+        title: 'ФУТБОЛКА СЛАДКИЕ ДЫРОЧКИ — MEGA⚡HYPE',
+        size: window.selectedSize || 'L',
+        qty: 1,
+        price: window.UNIT_PRICE_EUR,
+        image: window.galleryPhotos[0].src
+      });
+      window.updateCartCounters();
+      window.renderCart();
+    };
+
+    window.updateCartItemQty = function(index, delta) {
+      if (!window.cartItems[index]) return;
+      window.cartItems[index].qty += delta;
+      if (window.cartItems[index].qty <= 0) {
+        window.cartItems.splice(index, 1);
+      }
+      window.updateCartCounters();
+      window.renderCart();
+    };
+
+    window.removeCartItem = function(index) {
+      window.cartItems.splice(index, 1);
+      window.updateCartCounters();
+      window.renderCart();
+    };
+
+    window.updateCartCounters = function() {
+      const totalQty = window.cartItems.reduce((sum, item) => sum + item.qty, 0);
+      const headerBadge = document.getElementById('headerCartCount');
+      const mobileBadge = document.getElementById('mobileBarCartCount');
+      if (headerBadge) headerBadge.textContent = String(totalQty);
+      if (mobileBadge) mobileBadge.textContent = String(totalQty);
+    };
+
+    window.renderCart = function() {
+      const container = document.getElementById('cartItemsContainer');
+      const checkoutForm = document.getElementById('checkoutForm');
+      const orderSuccess = document.getElementById('order-success');
+      const cartFooter = document.getElementById('cartFooter');
+      const totalEurEl = document.getElementById('cartTotalEur');
+      const checkoutBtnTotal = document.getElementById('checkoutBtnTotal');
+
+      if (!container) return;
+
+      if (orderSuccess && window.cartItems.length > 0) {
+        orderSuccess.classList.add('hidden');
+      }
+
+      if (window.cartItems.length === 0) {
+        if (orderSuccess && !orderSuccess.classList.contains('hidden')) {
+          container.innerHTML = '';
+          if (checkoutForm) checkoutForm.classList.add('hidden');
+          if (cartFooter) cartFooter.classList.add('hidden');
+          return;
+        }
+
+        container.innerHTML = `
+          <div class="border-2 border-neutral-800 bg-black p-6 text-center flex flex-col items-center gap-3">
+            <div class="text-xs font-extrabold text-neutral-400 uppercase tracking-widest">
+              ⚡ КОРЗИНА ПУСТА
+            </div>
+            <p class="text-[11px] text-neutral-500 uppercase">
+              ДОБАВЬТЕ ЛИМИТИРОВАННУЮ ФУТБОЛКУ MEGA⚡HYPE В ЗАКАЗ
+            </p>
+            <button
+              type="button"
+              onclick="quickAddFromEmptyCart()"
+              class="brutal-btn px-4 py-2.5 text-xs font-black mt-1"
+            >
+              ⚡ ДОБАВИТЬ РАЗМЕР ${window.selectedSize} — 350 €
+            </button>
+          </div>
+        `;
+        if (checkoutForm) checkoutForm.classList.add('hidden');
+        if (cartFooter) cartFooter.classList.remove('hidden');
+        if (totalEurEl) totalEurEl.textContent = '0 €';
+        return;
+      }
+
+      let totalSum = 0;
+      container.innerHTML = window.cartItems
+        .map((item, idx) => {
+          const itemSum = item.qty * item.price;
+          totalSum += itemSum;
+          return `
+            <div class="border-2 border-neutral-700 bg-black p-3 flex gap-3 items-center">
+              <img
+                src="${item.image}"
+                referrerpolicy="no-referrer"
+                alt="${item.title}"
+                class="w-16 h-16 object-contain bg-white border border-neutral-600 flex-shrink-0"
+              />
+              <div class="flex-1 min-w-0">
+                <div class="font-['Russo_One'] text-xs text-white uppercase truncate">
+                  ${item.title}
+                </div>
+                <div class="text-[11px] text-[#ff001e] font-extrabold uppercase mt-0.5">
+                  РАЗМЕР: ${item.size} • ${item.price} €
+                </div>
+                <div class="flex items-center justify-between mt-2">
+                  <div class="flex items-center border border-neutral-600 bg-[#0f0f0f]">
+                    <button type="button" onclick="updateCartItemQty(${idx}, -1)" class="w-7 h-7 text-xs font-black text-white hover:bg-[#ff001e] cursor-pointer">−</button>
+                    <span class="w-7 text-center text-xs font-bold text-white">${item.qty}</span>
+                    <button type="button" onclick="updateCartItemQty(${idx}, 1)" class="w-7 h-7 text-xs font-black text-white hover:bg-[#ff001e] cursor-pointer">+</button>
+                  </div>
+                  <button type="button" onclick="removeCartItem(${idx})" class="text-[10px] text-neutral-400 hover:text-[#ff001e] font-bold uppercase underline cursor-pointer">
+                    УДАЛИТЬ
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+
+      if (checkoutForm) checkoutForm.classList.remove('hidden');
+      if (cartFooter) cartFooter.classList.remove('hidden');
+      if (totalEurEl) totalEurEl.textContent = `${totalSum} €`;
+      if (checkoutBtnTotal) checkoutBtnTotal.textContent = `${totalSum} €`;
+    };
+
+    window.ensureAtSymbol = function(input) {
+      if (!input.value.trim()) {
+        input.value = '@';
+      }
+    };
+
+    window.handleTelegramInput = function(input) {
+      let val = input.value.replace(/\s+/g, '');
+      if (val && !val.startsWith('@')) {
+        val = '@' + val.replace(/^@+/, '');
+      }
+      input.value = val;
+      const errEl = document.getElementById('telegramErrorMsg');
+      if (errEl) errEl.classList.add('hidden');
+    };
+
+    window.submitOrder = function(event) {
+      event.preventDefault();
+
+      const tgInput = document.getElementById('customerTelegram');
+      const errEl = document.getElementById('telegramErrorMsg');
+      const tgVal = tgInput ? tgInput.value.trim() : '';
+
+      if (!/^@[a-zA-Z0-9_]{4,32}$/.test(tgVal)) {
+        if (errEl) errEl.classList.remove('hidden');
+        if (tgInput) tgInput.focus();
+        return;
+      }
+
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      window.lastGeneratedOrderCode = `SD-${randomNum}`;
+      const startParam = `order_SD_${randomNum}`;
+      const botWebUrl = `https://t.me/${window.TG_BOT_USERNAME}?start=${encodeURIComponent(startParam)}`;
+
+      window.cartItems = [];
+      window.updateCartCounters();
+
+      const container = document.getElementById('cartItemsContainer');
+      const checkoutForm = document.getElementById('checkoutForm');
+      const cartFooter = document.getElementById('cartFooter');
+      const orderSuccess = document.getElementById('order-success');
+      const headerEl = document.getElementById('orderSuccessHeader');
+      const botLinkEl = document.getElementById('openTgBotLink');
+
+      if (container) container.innerHTML = '';
+      if (checkoutForm) checkoutForm.classList.add('hidden');
+      if (cartFooter) cartFooter.classList.add('hidden');
+      if (headerEl) headerEl.textContent = `ЗАКАЗ #${window.lastGeneratedOrderCode} ОФОРМЛЕН`;
+      if (botLinkEl) botLinkEl.href = botWebUrl;
+      if (orderSuccess) orderSuccess.classList.remove('hidden');
+
+      window.open(botWebUrl, '_blank', 'noopener,noreferrer');
+    };
+
+    window.handleBotLinkClick = function(event) {
+      const linkEl = event.currentTarget;
+      const webUrl = linkEl ? linkEl.href : `https://t.me/${window.TG_BOT_USERNAME}?start=order`;
+      const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+      if (isMobile) {
+        event.preventDefault();
+        const startMatch = webUrl.split('?start=')[1] || 'order';
+        const deepLink = `tg://resolve?domain=${window.TG_BOT_USERNAME}&start=${startMatch}`;
+        window.location.href = deepLink;
+        setTimeout(() => {
+          window.open(webUrl, '_blank', 'noopener,noreferrer');
+        }, 450);
+      }
+    };
+  </script>
+</head>
+<body id="top" class="min-h-screen flex flex-col selection:bg-red-600 selection:text-white">
+
+  <!-- ЛЕВАЯ ФИКСИРОВАННАЯ ПОЛОСА С КРАСНЫМИ МОЛНИЯМИ -->
+  <aside class="side-lightning-rail side-lightning-left" aria-hidden="true">
+    <svg class="lightning-svg" viewBox="0 0 52 1000" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polyline points="14,0 40,80 10,155 44,245 12,330 46,425 8,515 41,610 11,700 45,795 9,885 38,965 14,1000"
+                stroke="#FF001E" stroke-width="4.5" stroke-linejoin="miter" />
+      <polyline points="14,0 40,80 10,155 44,245 12,330 46,425 8,515 41,610 11,700 45,795 9,885 38,965 14,1000"
+                stroke="#FFD6DE" stroke-width="1.3" stroke-linejoin="miter" />
+      <polyline points="40,80 50,108 42,128" stroke="#B80016" stroke-width="2" />
+      <polyline points="44,245 51,272 42,298" stroke="#FF001E" stroke-width="2" />
+      <polyline points="46,425 51,455 41,480" stroke="#B80016" stroke-width="2" />
+      <polyline points="41,610 50,640 40,668" stroke="#FF001E" stroke-width="2" />
+      <polyline points="45,795 51,825 41,852" stroke="#B80016" stroke-width="2" />
+      <polygon points="18,185 37,185 24,218 39,218 14,265 22,228 11,228" fill="#FF001E" stroke="#FF859B" stroke-width="1"/>
+      <polygon points="18,545 37,545 24,578 39,578 14,625 22,588 11,588" fill="#FF001E" stroke="#FF859B" stroke-width="1"/>
+      <polygon points="18,895 37,895 24,928 39,928 14,975 22,938 11,938" fill="#FF001E" stroke="#FF859B" stroke-width="1"/>
+    </svg>
+  </aside>
+
+  <!-- ПРАВАЯ ФИКСИРОВАННАЯ ПОЛОСА С КРАСНЫМИ МОЛНИЯМИ -->
+  <aside class="side-lightning-rail side-lightning-right" aria-hidden="true">
+    <svg class="lightning-svg" viewBox="0 0 52 1000" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polyline points="38,0 12,80 42,155 8,245 40,330 6,425 44,515 11,610 41,700 7,795 43,885 14,965 38,1000"
+                stroke="#FF001E" stroke-width="4.5" stroke-linejoin="miter" />
+      <polyline points="38,0 12,80 42,155 8,245 40,330 6,425 44,515 11,610 41,700 7,795 43,885 14,965 38,1000"
+                stroke="#FFD6DE" stroke-width="1.3" stroke-linejoin="miter" />
+      <polyline points="12,80 2,108 10,128" stroke="#B80016" stroke-width="2" />
+      <polyline points="8,245 1,272 10,298" stroke="#FF001E" stroke-width="2" />
+      <polyline points="6,425 1,455 11,480" stroke="#B80016" stroke-width="2" />
+      <polyline points="11,610 2,640 12,668" stroke="#FF001E" stroke-width="2" />
+      <polyline points="7,795 1,825 11,852" stroke="#B80016" stroke-width="2" />
+      <polygon points="34,185 15,185 28,218 13,218 38,265 30,228 41,228" fill="#FF001E" stroke="#FF859B" stroke-width="1"/>
+      <polygon points="34,545 15,545 28,578 13,578 38,625 30,588 41,588" fill="#FF001E" stroke="#FF859B" stroke-width="1"/>
+      <polygon points="34,895 15,895 28,928 13,928 38,975 30,938 41,938" fill="#FF001E" stroke="#FF859B" stroke-width="1"/>
+    </svg>
+  </aside>
+
+  <!-- ВЕРХНЯЯ БЕГУЩАЯ СТРОКА (MARQUEE) -->
+  <div class="w-full bg-[#ff001e] border-b-2 border-white text-white overflow-hidden py-1.5 z-30 relative">
+    <div class="marquee-track font-extrabold text-[11px] sm:text-xs tracking-widest uppercase">
+      <span class="mx-4">⚡ СЛАДКИЕ ДЫРОЧКИ // LIMITED DROP 350 € // MEGA⚡HYPE УССУРИЙСК // HEAVY METAL APPAREL ⚡</span>
+      <span class="mx-4">⚡ СЛАДКИЕ ДЫРОЧКИ // LIMITED DROP 350 € // MEGA⚡HYPE УССУРИЙСК // HEAVY METAL APPAREL ⚡</span>
+      <span class="mx-4">⚡ СЛАДКИЕ ДЫРОЧКИ // LIMITED DROP 350 € // MEGA⚡HYPE УССУРИЙСК // HEAVY METAL APPAREL ⚡</span>
+      <span class="mx-4">⚡ СЛАДКИЕ ДЫРОЧКИ // LIMITED DROP 350 € // MEGA⚡HYPE УССУРИЙСК // HEAVY METAL APPAREL ⚡</span>
+    </div>
+  </div>
+
+  <!-- ОСНОВНОЙ КОНТЕЙНЕР С БЕЗОПАСНЫМИ ОТСТУПАМИ ОТ БОКОВЫХ МОЛНИЙ -->
+  <div class="flex-1 px-[26px] sm:px-[64px] max-w-[1400px] w-full mx-auto relative z-20">
+
+    <!-- ШАПКА САЙТА (HEADER) -->
+    <header class="border-b-2 border-[#ff001e] bg-[#0f0f0f] py-4 px-3 sm:px-6 mt-3 sm:mt-4 brutal-box relative z-30">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-3 sm:gap-4">
+        <!-- Логотип -->
+        <a href="#top" class="group flex flex-col items-center lg:items-start select-none max-w-full">
+          <div class="flex items-center justify-center gap-1.5 sm:gap-2">
+            <span class="metal-red-text brand-hero-title font-black uppercase">
+              СЛАДКИЕ
+            </span>
+            <svg class="w-5 h-7 sm:w-8 sm:h-11 flex-shrink-0 drop-shadow-[0_0_8px_#ff001e]" viewBox="0 0 36 52" fill="none">
+              <polygon points="22,2 4,29 17,29 11,50 32,21 19,21" fill="#FF001E" stroke="#FFFFFF" stroke-width="2" />
+            </svg>
+            <span class="metal-red-text brand-hero-title font-black uppercase">
+              ДЫРОЧКИ
+            </span>
+          </div>
+          <div class="w-full flex items-center gap-1.5 mt-1.5">
+            <div class="h-[2px] flex-1 bg-gradient-to-r from-transparent via-neutral-300 to-[#ff001e]"></div>
+            <span class="text-[9px] sm:text-xs font-extrabold tracking-[0.14em] sm:tracking-[0.22em] text-neutral-300 uppercase text-center">
+              HEAVY METAL APPAREL // MEGA⚡HYPE УССУРИЙСК
+            </span>
+            <div class="h-[2px] flex-1 bg-gradient-to-l from-transparent via-neutral-300 to-[#ff001e]"></div>
+          </div>
+        </a>
+
+        <!-- Навигация и кнопка открытия корзины -->
+        <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+          <nav class="flex flex-wrap items-center justify-center gap-2 text-[11px] sm:text-sm font-bold uppercase tracking-wider">
+            <a href="#product-showcase" class="whitespace-nowrap text-neutral-200 hover:text-[#ff001e] border border-neutral-700 hover:border-[#ff001e] bg-black px-2 py-1.5 transition">
+              [ ДРОП 350 € ]
+            </a>
+            <a href="#lookbook-section" class="whitespace-nowrap text-neutral-200 hover:text-[#ff001e] border border-neutral-700 hover:border-[#ff001e] bg-black px-2 py-1.5 transition">
+              [ ЛУКБУК ]
+            </a>
+            <button type="button" onclick="openSizeModal()" class="whitespace-nowrap text-neutral-200 hover:text-[#ff001e] border border-neutral-700 hover:border-[#ff001e] bg-black px-2 py-1.5 transition uppercase cursor-pointer">
+              [ РАЗМЕРЫ ]
+            </button>
+          </nav>
+
+          <button
+            id="openCartBtn"
+            type="button"
+            onclick="openCart()"
+            class="brutal-btn whitespace-nowrap px-4 py-2 text-xs sm:text-sm flex items-center gap-2"
+          >
+            <span>⚡ КОРЗИНА</span>
+            <span id="headerCartCount" class="bg-black text-white border border-white px-1.5 py-0.5 font-mono text-xs">
+              0
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ГЛАВНЫЙ БЛОК ТОВАРА (HERO PRODUCT SHOWCASE) -->
+    <main id="product-showcase" class="my-6 sm:my-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+
+        <!-- ЛЕВАЯ КОЛОНКА: ИНТЕРАКТИВНАЯ ГАЛЕРЕЯ ВСЕХ 4 ИСХОДНЫХ ФОТО -->
+        <div class="lg:col-span-6 flex flex-col gap-3 sm:gap-4">
+          <div class="brutal-box relative bg-[#0f0f0f] overflow-hidden group">
+            <!-- Верхняя плашка карточки галереи -->
+            <div class="flex flex-wrap items-center justify-between gap-2 bg-[#050505] border-b-2 border-[#ff001e] px-3 py-2">
+              <span class="bg-[#ff001e] text-white border border-white px-2.5 py-0.5 text-[10px] sm:text-xs font-extrabold tracking-wider uppercase whitespace-nowrap">
+                ⚡ HEAVY METAL EDITION
+              </span>
+              <button
+                type="button"
+                onclick="openLightbox(currentPhotoIndex)"
+                class="bg-black hover:bg-[#ff001e] text-white border border-white px-2.5 py-0.5 text-[10px] sm:text-xs font-bold tracking-wider uppercase whitespace-nowrap cursor-pointer transition"
+              >
+                [ УВЕЛИЧИТЬ ]
+              </button>
+            </div>
+
+            <!-- Контейнер основного изображения со стрелками Назад / Вперёд -->
+            <div class="relative aspect-square w-full bg-[#0a0a0a] flex items-center justify-center overflow-hidden" id="mainPreviewWrapper">
+              <button
+                type="button"
+                onclick="stepGallery(-1)"
+                class="absolute left-2 z-10 bg-black/90 hover:bg-[#ff001e] text-white border-2 border-white w-10 h-10 flex items-center justify-center text-base font-black cursor-pointer transition"
+                aria-label="Предыдущий кадр"
+              >
+                ←
+              </button>
+
+              <!-- Статически прописанный <img> первого фото в оригинальном качестве -->
+              <img
+                id="mainProductImage"
+                src="https://i.postimg.cc/4NCS9Kwy/IMG-5828.jpg"
+                referrerpolicy="no-referrer"
+                onclick="openLightbox(currentPhotoIndex)"
+                alt="ФУТБОЛКА СЛАДКИЕ ДЫРОЧКИ — MEGA⚡HYPE УССУРИЙСК"
+                class="w-full h-full object-contain transition duration-200 group-hover:scale-[1.02] cursor-zoom-in"
+              />
+
+              <button
+                type="button"
+                onclick="stepGallery(1)"
+                class="absolute right-2 z-10 bg-black/90 hover:bg-[#ff001e] text-white border-2 border-white w-10 h-10 flex items-center justify-center text-base font-black cursor-pointer transition"
+                aria-label="Следующий кадр"
+              >
+                →
+              </button>
+            </div>
+
+            <!-- Подпись активного кадра снизу -->
+            <div class="border-t-2 border-[#ff001e] bg-[#050505] px-3 sm:px-4 py-2.5 flex items-center justify-between text-[11px] sm:text-xs gap-2">
+              <span id="mainPhotoCaption" class="font-bold text-neutral-200 uppercase tracking-wider truncate">
+                КАДР 01 / 04 — ФУТБОЛКА MEGA⚡HYPE УССУРИЙСК
+              </span>
+              <span class="text-[#ff001e] font-extrabold whitespace-nowrap">350 €</span>
+            </div>
+          </div>
+
+          <!-- 4 статические кликабельные миниатюры -->
+          <div class="grid grid-cols-4 gap-2.5 sm:gap-3" id="thumbnailGrid">
+            <button
+              type="button"
+              class="thumb-card active bg-white p-0.5 aspect-square overflow-hidden cursor-pointer relative"
+              onclick="selectPhoto(0)"
+            >
+              <img
+                src="https://i.postimg.cc/4NCS9Kwy/IMG-5828.jpg"
+                referrerpolicy="no-referrer"
+                alt="Миниатюра 01 — Футболка план"
+                class="w-full h-full object-contain"
+              />
+              <span class="absolute bottom-0 left-0 z-10 bg-[#ff001e] text-white text-[10px] font-bold px-1.5 border-t border-r border-white">01</span>
+            </button>
+
+            <button
+              type="button"
+              class="thumb-card bg-[#0a0a0a] p-0.5 aspect-square overflow-hidden cursor-pointer relative"
+              onclick="selectPhoto(1)"
+            >
+              <img
+                src="https://i.postimg.cc/htyp4hYW/IMG-5825.jpg"
+                referrerpolicy="no-referrer"
+                alt="Миниатюра 02 — Лукбук 01"
+                class="w-full h-full object-cover object-top"
+              />
+              <span class="absolute bottom-0 left-0 z-10 bg-black/90 text-white text-[10px] font-bold px-1.5 border-t border-r border-[#ff001e]">02</span>
+            </button>
+
+            <button
+              type="button"
+              class="thumb-card bg-[#0a0a0a] p-0.5 aspect-square overflow-hidden cursor-pointer relative"
+              onclick="selectPhoto(2)"
+            >
+              <img
+                src="https://i.postimg.cc/MpPdZXLx/IMG-5826.jpg"
+                referrerpolicy="no-referrer"
+                alt="Миниатюра 03 — Лукбук 02"
+                class="w-full h-full object-cover object-top"
+              />
+              <span class="absolute bottom-0 left-0 z-10 bg-black/90 text-white text-[10px] font-bold px-1.5 border-t border-r border-[#ff001e]">03</span>
+            </button>
+
+            <button
+              type="button"
+              class="thumb-card bg-[#0a0a0a] p-0.5 aspect-square overflow-hidden cursor-pointer relative"
+              onclick="selectPhoto(3)"
+            >
+              <img
+                src="https://i.postimg.cc/t4S2R7cH/IMG-5827.jpg"
+                referrerpolicy="no-referrer"
+                alt="Миниатюра 04 — Лукбук 03"
+                class="w-full h-full object-cover object-top"
+              />
+              <span class="absolute bottom-0 left-0 z-10 bg-black/90 text-white text-[10px] font-bold px-1.5 border-t border-r border-[#ff001e]">04</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ПРАВАЯ КОЛОНКА: КАРТОЧКА ТОВАРА, ЦЕНА 350 €, РАЗМЕРЫ, ХАРАКТЕРИСТИКИ -->
+        <div class="lg:col-span-6 brutal-box p-4 sm:p-7 flex flex-col gap-5">
+          <!-- Шильдик серии и статус -->
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-neutral-800 pb-3">
+            <span class="bg-black border border-neutral-500 text-neutral-200 px-2.5 py-1 text-[11px] font-bold uppercase tracking-widest">
+              АРТИКУЛ: SD-80S-USSURIYSK
+            </span>
+            <span class="text-[11px] font-extrabold text-[#ff001e] uppercase tracking-widest flex items-center gap-1.5">
+              <span class="inline-block w-2.5 h-2.5 bg-[#ff001e] animate-ping"></span>
+              ЛИМИТИРОВАННЫЙ ТИРАЖ • В НАЛИЧИИ
+            </span>
+          </div>
+
+          <!-- Заголовок товара -->
+          <div>
+            <div class="text-[11px] sm:text-xs font-extrabold text-neutral-400 uppercase tracking-[0.18em] mb-1">
+              LIMITED EDITION HEAVY METAL DROP
+            </div>
+            <h1 class="font-['Russo_One'] text-2xl sm:text-4xl text-white uppercase leading-tight tracking-wide">
+              ФУТБОЛКА <span class="metal-red-text">СЛАДКИЕ ДЫРОЧКИ</span> — MEGA⚡HYPE
+            </h1>
+            <p class="text-xs sm:text-sm text-neutral-400 mt-3 leading-relaxed">
+              Тяжёлый оверсайз-мерч в духе олдскульного хэви-металла 80-х.
+              Прямой агрессивный силуэт, плотный чёрный хлопок 280 г/м² и шелкография повышенной стойкости с красной молнией.
+            </p>
+          </div>
+
+          <!-- ОСТРЫЙ ПРЯМОУГОЛЬНЫЙ БЛОК ЦЕНЫ: 350 € -->
+          <div class="bg-[#050505] border-2 border-[#ff001e] shadow-[4px_4px_0px_#b80016] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <div class="text-[10px] sm:text-[11px] font-bold text-neutral-400 uppercase tracking-[0.2em]">
+                ОФИЦИАЛЬНАЯ ЦЕНА ДРОПА
+              </div>
+              <div class="flex items-baseline gap-2.5 mt-1">
+                <span class="font-['Russo_One'] text-4xl sm:text-5xl text-white tracking-wider drop-shadow-[2px_2px_0px_#ff001e]">
+                  350 €
+                </span>
+                <span class="text-xs sm:text-sm font-extrabold text-[#ff001e] uppercase">
+                  (350 ЕВРО)
+                </span>
+              </div>
+            </div>
+            <div class="border border-[#ff001e] bg-red-950/40 px-3 py-2 text-[11px] text-neutral-200 font-bold uppercase">
+              ⚡ БЕСПЛАТНАЯ ДОСТАВКА<br />ПО МИРУ / СНГ
+            </div>
+          </div>
+
+          <!-- ВЫБОР РАЗМЕРА -->
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <label class="text-xs font-extrabold uppercase tracking-widest text-neutral-200">
+                РАЗМЕР: <span id="selectedSizeLabel" class="text-[#ff001e] ml-1">L</span>
+                <span id="sizeStockNote" class="text-neutral-400 font-normal ml-1.5">(В НАЛИЧИИ: 4 ШТ.)</span>
+              </label>
+              <button
+                type="button"
+                onclick="openSizeModal()"
+                class="text-xs font-bold text-[#ff001e] hover:text-white underline uppercase cursor-pointer"
+              >
+                ТАБЛИЦА РАЗМЕРОВ →
+              </button>
+            </div>
+            <div class="grid grid-cols-5 gap-2" id="sizeSelector">
+              <button type="button" onclick="selectSize('S')" class="size-btn py-2.5 sm:py-3 text-sm sm:text-base cursor-pointer" data-size="S">S</button>
+              <button type="button" onclick="selectSize('M')" class="size-btn py-2.5 sm:py-3 text-sm sm:text-base cursor-pointer" data-size="M">M</button>
+              <button type="button" onclick="selectSize('L')" class="size-btn selected py-2.5 sm:py-3 text-sm sm:text-base cursor-pointer" data-size="L">L</button>
+              <button type="button" onclick="selectSize('XL')" class="size-btn py-2.5 sm:py-3 text-sm sm:text-base cursor-pointer" data-size="XL">XL</button>
+              <button type="button" onclick="selectSize('XXL')" class="size-btn py-2.5 sm:py-3 text-sm sm:text-base cursor-pointer" data-size="XXL">XXL</button>
+            </div>
+          </div>
+
+          <!-- ВЫБОР КОЛИЧЕСТВА -->
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center border-2 border-neutral-500 bg-black">
+              <span class="px-2.5 text-[11px] font-bold text-neutral-400 uppercase border-r border-neutral-700">КОЛ-ВО</span>
+              <button
+                type="button"
+                onclick="changeProductQty(-1)"
+                class="w-10 h-10 text-lg font-extrabold text-white hover:bg-[#ff001e] transition cursor-pointer"
+                aria-label="Уменьшить количество"
+              >
+                −
+              </button>
+              <span id="productQtyDisplay" class="w-10 text-center font-extrabold text-sm text-white">1</span>
+              <button
+                type="button"
+                onclick="changeProductQty(1)"
+                class="w-10 h-10 text-lg font-extrabold text-white hover:bg-[#ff001e] transition cursor-pointer"
+                aria-label="Увеличить количество"
+              >
+                +
+              </button>
+            </div>
+
+            <div class="text-xs text-neutral-400 font-bold uppercase">
+              ИТОГО: <span id="subtotalPreview" class="text-white text-base font-extrabold ml-1">350 €</span>
+            </div>
+          </div>
+
+          <!-- ГЛАВНЫЕ КНОПКИ ДЕЙСТВИЯ -->
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-1">
+            <button
+              type="button"
+              onclick="addToCartAndOpen()"
+              class="sm:col-span-8 brutal-btn py-3.5 px-4 text-xs sm:text-sm font-black text-center"
+            >
+              ⚡ ДОБАВИТЬ В КОРЗИНУ — <span id="addBtnPrice">350 €</span>
+            </button>
+            <button
+              type="button"
+              onclick="openCart()"
+              class="sm:col-span-4 brutal-btn-secondary py-3.5 px-3 text-xs font-bold text-center"
+            >
+              ОТКРЫТЬ КОРЗИНУ
+            </button>
+          </div>
+
+          <!-- ТАБЛИЦА ТЕХНИЧЕСКИХ ХАРАКТЕРИСТИК -->
+          <div class="border-2 border-neutral-700 bg-black mt-1">
+            <div class="bg-neutral-900 border-b-2 border-neutral-700 px-3.5 py-2 text-[11px] sm:text-xs font-extrabold uppercase tracking-widest chrome-text">
+              ⚡ СПЕЦИФИКАЦИЯ ИЗДЕЛИЯ / HEAVY METAL SPEC
+            </div>
+            <table class="w-full text-[11px] sm:text-xs text-left border-collapse">
+              <tbody>
+                <tr class="border-b border-neutral-800">
+                  <th class="py-2 px-3.5 text-neutral-400 font-bold uppercase w-2/5 border-r border-neutral-800">ТКАНЬ</th>
+                  <td class="py-2 px-3.5 text-white font-bold">100% ТЯЖЕЛЫЙ ХЛОПОК 280 Г/М²</td>
+                </tr>
+                <tr class="border-b border-neutral-800">
+                  <th class="py-2 px-3.5 text-neutral-400 font-bold uppercase border-r border-neutral-800">КРОЙ</th>
+                  <td class="py-2 px-3.5 text-white font-bold">ОВЕРСАЙЗ КРОЙ / СПУЩЕННОЕ ПЛЕЧО</td>
+                </tr>
+                <tr class="border-b border-neutral-800">
+                  <th class="py-2 px-3.5 text-neutral-400 font-bold uppercase border-r border-neutral-800">НАНЕСЕНИЕ</th>
+                  <td class="py-2 px-3.5 text-white font-bold">ШЕЛКОГРАФИЯ ПОВЫШЕННОЙ СТОЙКОСТИ</td>
+                </tr>
+                <tr class="border-b border-neutral-800">
+                  <th class="py-2 px-3.5 text-neutral-400 font-bold uppercase border-r border-neutral-800">СЕРИЯ</th>
+                  <td class="py-2 px-3.5 text-[#ff001e] font-extrabold">ЛИМИТИРОВАННЫЙ ТИРАЖ • УССУРИЙСК</td>
+                </tr>
+                <tr>
+                  <th class="py-2 px-3.5 text-neutral-400 font-bold uppercase border-r border-neutral-800">ЦЕНА</th>
+                  <td class="py-2 px-3.5 text-white font-bold">350 €</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- РАЗДЕЛИТЕЛЬ С МЕТАЛЛИЧЕСКИМИ МОЛНИЯМИ -->
+    <div class="my-8 sm:my-10 flex items-center gap-3">
+      <div class="h-1 flex-1 bg-[#ff001e]"></div>
+      <div class="border-2 border-[#ff001e] bg-black px-3 sm:px-4 py-1.5 text-[10px] sm:text-xs font-black tracking-[0.2em] uppercase text-white shadow-[4px_4px_0px_#b80016] text-center">
+        ⚡ NO MERCY • 0PX ROUNDED CORNERS ⚡
+      </div>
+      <div class="h-1 flex-1 bg-[#ff001e]"></div>
+    </div>
+
+    <!-- ОТДЕЛЬНЫЙ БЛОК «ЛУКБУК // ХРОНИКА ДРОПА» -->
+    <section id="lookbook-section" class="my-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-6 border-b-2 border-[#ff001e] pb-4">
+        <div>
+          <span class="text-[11px] sm:text-xs font-extrabold text-[#ff001e] uppercase tracking-[0.22em]">
+            ⚡ АРХИВ УЛИЦ И СТУДИИ • ВСЕ 4 КАДРА
+          </span>
+          <h2 class="font-['Russo_One'] text-2xl sm:text-4xl uppercase text-white mt-1 tracking-wide">
+            ЛУКБУК // <span class="metal-red-text">ХРОНИКА ДРОПА</span>
+          </h2>
+        </div>
+        <span class="text-[11px] text-neutral-400 uppercase font-bold">
+          НАЖМИТЕ НА КАДР ДЛЯ УВЕЛИЧЕНИЯ
+        </span>
+      </div>
+
+      <!-- Сетка из 4 статических острых карточек -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+        <!-- Карточка 01 -->
+        <article class="brutal-box-chrome flex flex-col bg-[#0f0f0f] group">
+          <div class="relative aspect-[3/4] w-full bg-white overflow-hidden border-b-2 border-[#ff001e]">
+            <img
+              src="https://i.postimg.cc/4NCS9Kwy/IMG-5828.jpg"
+              referrerpolicy="no-referrer"
+              onclick="openLightbox(0)"
+              alt="СЛАДКИЕ ДЫРОЧКИ — Кадр 01"
+              class="w-full h-full object-contain transition duration-300 group-hover:scale-105 cursor-zoom-in"
+            />
+            <div class="absolute top-2 left-2 z-10 bg-[#ff001e] text-white text-[10px] font-black px-2 py-0.5 border border-white">
+              КАДР // 01
+            </div>
+          </div>
+          <div class="p-3 sm:p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Russo_One'] text-xs sm:text-sm text-white uppercase tracking-wide">
+                01. ОРИГИНАЛ ДРОПА
+              </h3>
+              <p class="text-[11px] text-neutral-400 mt-1 hidden sm:block">
+                Футболка «СЛАДКИЕ ДЫРОЧКИ» с принтом MEGA⚡HYPE УССУРИЙСК.
+              </p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-neutral-800 flex items-center justify-between text-[11px] font-extrabold">
+              <span class="text-[#ff001e]">350 €</span>
+              <button type="button" onclick="openLightbox(0)" class="text-neutral-200 hover:text-white underline uppercase cursor-pointer">
+                ОТКРЫТЬ
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 02 -->
+        <article class="brutal-box-chrome flex flex-col bg-[#0f0f0f] group">
+          <div class="relative aspect-[3/4] w-full bg-[#050505] overflow-hidden border-b-2 border-[#ff001e]">
+            <img
+              src="https://i.postimg.cc/htyp4hYW/IMG-5825.jpg"
+              referrerpolicy="no-referrer"
+              onclick="openLightbox(1)"
+              alt="СЛАДКИЕ ДЫРОЧКИ — Кадр 02"
+              class="w-full h-full object-cover object-top transition duration-300 group-hover:scale-105 cursor-zoom-in"
+            />
+            <div class="absolute top-2 left-2 z-10 bg-[#ff001e] text-white text-[10px] font-black px-2 py-0.5 border border-white">
+              КАДР // 02
+            </div>
+          </div>
+          <div class="p-3 sm:p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Russo_One'] text-xs sm:text-sm text-white uppercase tracking-wide">
+                02. ПОСАДКА В ЗАЛЕ
+              </h3>
+              <p class="text-[11px] text-neutral-400 mt-1 hidden sm:block">
+                Свободный оверсайз-крой и яркий красно-белый принт на груди.
+              </p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-neutral-800 flex items-center justify-between text-[11px] font-extrabold">
+              <span class="text-[#ff001e]">350 €</span>
+              <button type="button" onclick="openLightbox(1)" class="text-neutral-200 hover:text-white underline uppercase cursor-pointer">
+                ОТКРЫТЬ
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 03 -->
+        <article class="brutal-box-chrome flex flex-col bg-[#0f0f0f] group">
+          <div class="relative aspect-[3/4] w-full bg-[#050505] overflow-hidden border-b-2 border-[#ff001e]">
+            <img
+              src="https://i.postimg.cc/MpPdZXLx/IMG-5826.jpg"
+              referrerpolicy="no-referrer"
+              onclick="openLightbox(2)"
+              alt="СЛАДКИЕ ДЫРОЧКИ — Кадр 03"
+              class="w-full h-full object-cover object-top transition duration-300 group-hover:scale-105 cursor-zoom-in"
+            />
+            <div class="absolute top-2 left-2 z-10 bg-[#ff001e] text-white text-[10px] font-black px-2 py-0.5 border border-white">
+              КАДР // 03
+            </div>
+          </div>
+          <div class="p-3 sm:p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Russo_One'] text-xs sm:text-sm text-white uppercase tracking-wide">
+                03. УЛИЦЫ УССУРИЙСКА
+              </h3>
+              <p class="text-[11px] text-neutral-400 mt-1 hidden sm:block">
+                Тяжёлый хлопок 280 г/м² отлично держит форму в любую погоду.
+              </p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-neutral-800 flex items-center justify-between text-[11px] font-extrabold">
+              <span class="text-[#ff001e]">350 €</span>
+              <button type="button" onclick="openLightbox(2)" class="text-neutral-200 hover:text-white underline uppercase cursor-pointer">
+                ОТКРЫТЬ
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 04 -->
+        <article class="brutal-box-chrome flex flex-col bg-[#0f0f0f] group">
+          <div class="relative aspect-[3/4] w-full bg-[#050505] overflow-hidden border-b-2 border-[#ff001e]">
+            <img
+              src="https://i.postimg.cc/t4S2R7cH/IMG-5827.jpg"
+              referrerpolicy="no-referrer"
+              onclick="openLightbox(3)"
+              alt="СЛАДКИЕ ДЫРОЧКИ — Кадр 04"
+              class="w-full h-full object-cover object-top transition duration-300 group-hover:scale-105 cursor-zoom-in"
+            />
+            <div class="absolute top-2 left-2 z-10 bg-[#ff001e] text-white text-[10px] font-black px-2 py-0.5 border border-white">
+              КАДР // 04
+            </div>
+          </div>
+          <div class="p-3 sm:p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Russo_One'] text-xs sm:text-sm text-white uppercase tracking-wide">
+                04. ЗЕРКАЛО БУТИКА
+              </h3>
+              <p class="text-[11px] text-neutral-400 mt-1 hidden sm:block">
+                Брутальный ретро-силуэт для повседневного стритвир-образа.
+              </p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-neutral-800 flex items-center justify-between text-[11px] font-extrabold">
+              <span class="text-[#ff001e]">350 €</span>
+              <button type="button" onclick="openLightbox(3)" class="text-neutral-200 hover:text-white underline uppercase cursor-pointer">
+                ОТКРЫТЬ
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ПОДВАЛ В РЕТРО-МЕТАЛ СТИЛЕ (FOOTER) -->
+    <footer class="mt-14 mb-8 brutal-box p-5 sm:p-8 bg-[#0f0f0f]">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-5">
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+          <div class="flex items-center gap-2">
+            <span class="metal-red-text text-xl sm:text-3xl font-black uppercase">СЛАДКИЕ</span>
+            <svg class="w-5 h-7 sm:w-6 sm:h-8 drop-shadow-[0_0_8px_#ff001e]" viewBox="0 0 36 52" fill="none">
+              <polygon points="22,2 4,29 17,29 11,50 32,21 19,21" fill="#FF001E" stroke="#FFFFFF" stroke-width="2" />
+            </svg>
+            <span class="metal-red-text text-xl sm:text-3xl font-black uppercase">ДЫРОЧКИ</span>
+          </div>
+          <p class="text-[11px] sm:text-xs text-neutral-400 uppercase tracking-widest mt-2">
+            HEAVY METAL APPAREL • УССУРИЙСК — УССУРИЙСК • ЛИМИТИРОВАННЫЙ ДРОП 350 €
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <button type="button" onclick="addToCartAndOpen()" class="brutal-btn px-4 py-2.5 text-xs font-black">
+            ⚡ КУПИТЬ СЕЙЧАС — 350 €
+          </button>
+          <a href="#top" class="brutal-btn-secondary px-4 py-2.5 text-xs font-bold">
+            НАВЕРХ ↑
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-neutral-800 mt-5 pt-4 flex flex-col sm:flex-row items-center justify-between text-[10px] sm:text-[11px] text-neutral-500 uppercase gap-2 text-center">
+        <span>© 1986–2026 СЛАДКИЕ ДЫРОЧКИ RECORDS & MERCH. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span>
+        <span class="text-[#ff001e] font-bold">⚡ SHARP EDGES ONLY • 0PX RADIUS ⚡</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- МОБИЛЬНАЯ ПЛАВАЮЩАЯ НИЖНЯЯ ПАНЕЛЬ БЫСТРОГО ПЕРЕХОДА В КОРЗИНУ -->
+  <div class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#050505] border-t-2 border-[#ff001e] px-3 py-2 flex items-center justify-between gap-2 shadow-[0_-4px_18px_rgba(0,0,0,0.95)]">
+    <div class="flex flex-col">
+      <span class="text-[9px] text-neutral-400 uppercase font-bold leading-none">СЛАДКИЕ ДЫРОЧКИ</span>
+      <span class="font-['Russo_One'] text-base text-white leading-tight mt-0.5">350 €</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <button
+        type="button"
+        onclick="addToCartAndOpen()"
+        class="brutal-btn px-3 py-2 text-[11px] font-black"
+      >
+        ⚡ В КОРЗИНУ
+      </button>
+      <button
+        type="button"
+        onclick="openCart()"
+        class="brutal-btn-secondary px-3 py-2 text-[11px] font-black flex items-center gap-1.5"
+      >
+        <span>КОРЗИНА</span>
+        <span id="mobileBarCartCount" class="bg-[#ff001e] text-white border border-white px-1.5 py-0.2 font-mono text-[11px]">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО: ТАБЛИЦА РАЗМЕРОВ -->
+  <div id="sizeModal" class="metal-modal p-4" onclick="handleBackdropClick(event, 'sizeModal', closeSizeModal)">
+    <div class="brutal-box bg-[#0f0f0f] max-w-lg w-full p-5 sm:p-6 relative">
+      <div class="flex items-center justify-between border-b-2 border-[#ff001e] pb-3 mb-4">
+        <h3 class="font-['Russo_One'] text-base sm:text-xl text-white uppercase tracking-wider">
+          ⚡ ТАБЛИЦА РАЗМЕРОВ (СМ)
+        </h3>
+        <button type="button" onclick="closeSizeModal()" class="bg-[#ff001e] text-white border border-white px-2.5 py-1 text-xs font-black cursor-pointer">
+          ✕ ЗАКРЫТЬ
+        </button>
+      </div>
+      <p class="text-xs text-neutral-400 mb-4 uppercase">
+        Модель имеет свободный оверсайз-крой Heavy Boxy Fit. Измерения приведены в сантиметрах.
+      </p>
+      <div class="overflow-x-auto border-2 border-neutral-700">
+        <table class="w-full text-xs text-center border-collapse">
+          <thead class="bg-[#ff001e] text-white font-extrabold uppercase">
+            <tr>
+              <th class="py-2.5 px-2.5 border-r border-white">РАЗМЕР</th>
+              <th class="py-2.5 px-2.5 border-r border-white">ШИРИНА ГРУДИ</th>
+              <th class="py-2.5 px-2.5 border-r border-white">ДЛИНА</th>
+              <th class="py-2.5 px-2.5">РУКАВ</th>
+            </tr>
+          </thead>
+          <tbody class="bg-black text-neutral-200 font-bold">
+            <tr class="border-b border-neutral-800">
+              <td class="py-2 px-2.5 border-r border-neutral-800 text-[#ff001e] font-black">S</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">56 см</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">71 см</td>
+              <td class="py-2 px-2.5">23 см</td>
+            </tr>
+            <tr class="border-b border-neutral-800">
+              <td class="py-2 px-2.5 border-r border-neutral-800 text-[#ff001e] font-black">M</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">59 см</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">74 см</td>
+              <td class="py-2 px-2.5">24 см</td>
+            </tr>
+            <tr class="border-b border-neutral-800 bg-neutral-900/60">
+              <td class="py-2 px-2.5 border-r border-neutral-800 text-[#ff001e] font-black">L</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">62 см</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">77 см</td>
+              <td class="py-2 px-2.5">25 см</td>
+            </tr>
+            <tr class="border-b border-neutral-800">
+              <td class="py-2 px-2.5 border-r border-neutral-800 text-[#ff001e] font-black">XL</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">65 см</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">80 см</td>
+              <td class="py-2 px-2.5">26 см</td>
+            </tr>
+            <tr>
+              <td class="py-2 px-2.5 border-r border-neutral-800 text-[#ff001e] font-black">XXL</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">68 см</td>
+              <td class="py-2 px-2.5 border-r border-neutral-800">82 см</td>
+              <td class="py-2 px-2.5">27 см</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ПОЛНОЭКРАННЫЙ ЛАЙТБОКС ДЛЯ ПРОСМОТРА ВСЕХ 4 КАДРОВ -->
+  <div id="lightboxModal" class="metal-modal flex-col p-3 sm:p-4" onclick="handleBackdropClick(event, 'lightboxModal', closeLightbox)">
+    <div class="w-full max-w-4xl flex items-center justify-between border-2 border-[#ff001e] bg-[#0f0f0f] px-3 sm:px-4 py-2.5 mb-3 gap-2">
+      <span id="lightboxCaption" class="text-[11px] sm:text-sm font-extrabold text-white uppercase tracking-wider truncate">
+        КАДР 01 / 04
+      </span>
+      <button type="button" onclick="closeLightbox()" class="bg-[#ff001e] hover:bg-[#b80016] text-white border border-white px-2.5 py-1 text-xs font-black uppercase cursor-pointer flex-shrink-0">
+        ✕ ЗАКРЫТЬ
+      </button>
+    </div>
+
+    <div class="relative w-full max-w-4xl h-[75vh] border-2 border-white bg-[#0f0f0f] flex items-center justify-center overflow-hidden">
+      <button
+        type="button"
+        onclick="stepLightbox(-1)"
+        class="absolute left-2 sm:left-3 z-10 bg-black/90 hover:bg-[#ff001e] text-white border-2 border-white px-3 py-2 text-base font-black cursor-pointer"
+        aria-label="Предыдущее фото"
+      >
+        ←
+      </button>
+
+      <img
+        id="lightboxImg"
+        src="https://i.postimg.cc/4NCS9Kwy/IMG-5828.jpg"
+        referrerpolicy="no-referrer"
+        alt="Увеличенное фото СЛАДКИЕ ДЫРОЧКИ"
+        class="max-h-full max-w-full object-contain"
+      />
+
+      <button
+        type="button"
+        onclick="stepLightbox(1)"
+        class="absolute right-2 sm:right-3 z-10 bg-black/90 hover:bg-[#ff001e] text-white border-2 border-white px-3 py-2 text-base font-black cursor-pointer"
+        aria-label="Следующее фото"
+      >
+        →
+      </button>
+    </div>
+  </div>
+
+  <!-- ВЫДВИЖНАЯ / МОДАЛЬНАЯ КОРЗИНА (#cart-modal) С z-index: 9999 -->
+  <div id="cart-modal" onclick="handleBackdropClick(event, 'cart-modal', closeCart)">
+    <div class="w-full max-w-md bg-[#0f0f0f] border-l-4 border-[#ff001e] h-full flex flex-col justify-between p-4 sm:p-6 overflow-y-auto shadow-[-8px_0_32px_rgba(0,0,0,0.95)]">
+      <div>
+        <div class="flex items-center justify-between border-b-2 border-[#ff001e] pb-4">
+          <div class="flex items-center gap-2">
+            <span class="text-[#ff001e] text-xl font-black">⚡</span>
+            <h2 class="font-['Russo_One'] text-lg sm:text-xl text-white uppercase tracking-wider">
+              ВАША КОРЗИНА
+            </h2>
+          </div>
+          <button
+            type="button"
+            onclick="closeCart()"
+            class="bg-black hover:bg-[#ff001e] text-white border-2 border-white px-3 py-1 text-xs font-black uppercase cursor-pointer"
+          >
+            ✕ ЗАКРЫТЬ
+          </button>
+        </div>
+
+        <!-- Список товаров или кнопка быстрого добавления при пустой корзине -->
+        <div id="cartItemsContainer" class="mt-5 flex flex-col gap-4"></div>
+
+        <!-- Форма оформления заказа -->
+        <form id="checkoutForm" onsubmit="submitOrder(event)" class="hidden mt-6 border-t-2 border-neutral-800 pt-5 flex flex-col gap-3">
+          <div class="text-xs font-extrabold text-[#ff001e] uppercase tracking-widest">
+            ⚡ ОФОРМЛЕНИЕ ДОСТАВКИ
+          </div>
+          <input
+            type="text"
+            id="customerName"
+            required
+            placeholder="ИМЯ"
+            class="w-full bg-black border-2 border-neutral-600 focus:border-[#ff001e] outline-none px-3 py-2.5 text-xs text-white font-bold uppercase"
+          />
+          <input
+            type="text"
+            id="customerCity"
+            required
+            placeholder="ГОРОД"
+            class="w-full bg-black border-2 border-neutral-600 focus:border-[#ff001e] outline-none px-3 py-2.5 text-xs text-white font-bold uppercase"
+          />
+          <div>
+            <label for="customerTelegram" class="block text-[10px] font-extrabold text-neutral-300 uppercase tracking-wider mb-1">
+              TELEGRAM USERNAME ПОКУПАТЕЛЯ (С СИМВОЛОМ @) *
+            </label>
+            <input
+              type="text"
+              id="customerTelegram"
+              required
+              placeholder="@USERNAME"
+              oninput="handleTelegramInput(this)"
+              onfocus="ensureAtSymbol(this)"
+              class="w-full bg-black border-2 border-neutral-600 focus:border-[#ff001e] outline-none px-3 py-2.5 text-xs text-white font-bold"
+            />
+            <p id="telegramErrorMsg" class="hidden text-[11px] font-extrabold text-[#ff001e] mt-1 uppercase">
+              ⚡ ВВЕДИТЕ TELEGRAM USERNAME С @ (МИНИМУМ 5 СИМВОЛОВ: ЛАТИНИЦА, ЦИФРЫ, _)
+            </p>
+          </div>
+          <button type="submit" class="brutal-btn w-full py-3.5 text-xs sm:text-sm font-black mt-2">
+            ⚡ ОФОРМИТЬ ЗАКАЗ — <span id="checkoutBtnTotal">350 €</span>
+          </button>
+        </form>
+
+        <!-- Подтверждение заказа: центрированная крупная кнопка перехода в бота с автозапуском /start -->
+        <div id="order-success" class="hidden min-h-[60vh] flex flex-col items-center justify-center text-center px-4">
+          <div id="orderSuccessHeader" class="font-['Russo_One'] text-base sm:text-lg text-white uppercase tracking-widest mb-6 border-b-2 border-[#ff001e] pb-2">
+            ЗАКАЗ #SD-0000 ОФОРМЛЕН
+          </div>
+
+          <a
+            id="openTgBotLink"
+            href="https://t.me/sladkie_drop_bot?start=order_SD-0000"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="handleBotLinkClick(event)"
+            class="w-full max-w-md py-6 px-6 text-xl sm:text-2xl font-['Russo_One'] font-black uppercase tracking-wider bg-[#ff001e] hover:bg-[#d10018] text-white border-4 border-white shadow-[8px_8px_0px_#8a0010] active:translate-x-1 active:translate-y-1 transition-all flex items-center justify-center gap-3 cursor-pointer"
+          >
+            ⚡ ПЕРЕЙТИ В БОТА
+          </a>
+        </div>
+      </div>
+
+      <div id="cartFooter" class="border-t-2 border-[#ff001e] pt-4 mt-6">
+        <div class="flex items-center justify-between text-xs text-neutral-400 font-bold uppercase mb-1">
+          <span>ДОСТАВКА</span>
+          <span class="text-white">0 € (FREE)</span>
+        </div>
+        <div class="flex items-center justify-between text-base sm:text-lg font-black text-white uppercase mt-2">
+          <span>ИТОГО К ОПЛАТЕ:</span>
+          <span id="cartTotalEur" class="text-2xl text-[#ff001e] font-['Russo_One']">0 €</span>
+        </div>
+        <div class="mt-3 pt-2.5 border-t border-neutral-800 flex items-center justify-between text-[10px] text-neutral-400 uppercase font-bold">
+          <span>TELEGRAM BOT:</span>
+          <a href="https://t.me/sladkie_drop_bot" target="_blank" rel="noopener noreferrer" class="text-[#ff001e] hover:text-white underline">
+            @SLADKIE_DROP_BOT ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Закрытие модальных окон по клавише Escape и навигация стрелками в лайтбоксе
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        window.closeLightbox();
+        window.closeSizeModal();
+        window.closeCart();
+      } else if (document.getElementById('lightboxModal')?.classList.contains('is-open')) {
+        if (e.key === 'ArrowLeft') window.stepLightbox(-1);
+        if (e.key === 'ArrowRight') window.stepLightbox(1);
+      }
+    });
+  </script>
+</body>
+</html>
